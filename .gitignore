@@ -1,0 +1,6 @@
+# Large template directory (109MB) - exclude from git
+Ekka - Ecommerce HTML Template + Admin Dashboard/
+
+# Optional: Add other root-level files you don't want to track
+# *.log
+# .DS_Store
